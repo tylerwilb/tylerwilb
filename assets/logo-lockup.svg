@@ -1,0 +1,39 @@
+<svg width="800" height="620" viewBox="0 0 800 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="620" rx="64" fill="#F6FBFF"/>
+  <defs>
+    <linearGradient id="cord2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E7FB8"/>
+      <stop offset="100%" stop-color="#0E4C7D"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(80 40)">
+    <path d="M60 126C180 126 260 142 320 162C380 142 460 126 580 126" stroke="#0E4C7D" stroke-width="52" stroke-linecap="round"/>
+    <path d="M320 162V420" stroke="url(#cord2)" stroke-width="92" stroke-linecap="round"/>
+    <g transform="translate(230 102)">
+      <rect x="-16" y="-12" width="82" height="50" rx="9" fill="#0E4C7D" stroke="#073557" stroke-width="6"/>
+      <rect x="10" y="-22" width="32" height="18" rx="4" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+      <rect x="10" y="26" width="32" height="12" rx="3" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+      <rect x="-6" y="0" width="14" height="16" fill="#F7D046"/>
+      <rect x="12" y="0" width="14" height="16" fill="#F7D046"/>
+      <rect x="30" y="0" width="14" height="16" fill="#F7D046"/>
+    </g>
+    <g transform="translate(350 102)">
+      <rect x="-16" y="-12" width="82" height="50" rx="9" fill="#0E4C7D" stroke="#073557" stroke-width="6"/>
+      <rect x="10" y="-22" width="32" height="18" rx="4" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+      <rect x="10" y="26" width="32" height="12" rx="3" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+      <rect x="-6" y="0" width="14" height="16" fill="#F7D046"/>
+      <rect x="12" y="0" width="14" height="16" fill="#F7D046"/>
+      <rect x="30" y="0" width="14" height="16" fill="#F7D046"/>
+    </g>
+    <g transform="translate(294 426)">
+      <rect x="-16" y="-12" width="82" height="50" rx="9" fill="#0E4C7D" stroke="#073557" stroke-width="6"/>
+      <rect x="10" y="-22" width="32" height="18" rx="4" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+      <rect x="10" y="26" width="32" height="12" rx="3" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+      <rect x="-6" y="0" width="14" height="16" fill="#F7D046"/>
+      <rect x="12" y="0" width="14" height="16" fill="#F7D046"/>
+      <rect x="30" y="0" width="14" height="16" fill="#F7D046"/>
+    </g>
+    <text x="320" y="46" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="74" font-weight="800" fill="#0E4C7D" letter-spacing="8">TYLERS</text>
+    <text x="320" y="536" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="38" font-weight="700" fill="#0E4C7D" letter-spacing="8">TECH   COMPANY</text>
+  </g>
+</svg>
