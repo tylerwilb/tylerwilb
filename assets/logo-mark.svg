@@ -1,0 +1,37 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E7FB8"/>
+      <stop offset="100%" stop-color="#0E4C7D"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" rx="48" fill="#f6fbff"/>
+  <path d="M120 172C206 172 282 188 320 202C358 188 434 172 520 172" stroke="#0E4C7D" stroke-width="52" stroke-linecap="round"/>
+  <path d="M320 202C320 202 320 260 320 488" stroke="url(#cord)" stroke-width="88" stroke-linecap="round"/>
+  <path d="M170 184C190 184 210 188 228 198" stroke="#42A2E0" stroke-width="30" stroke-linecap="round"/>
+  <path d="M470 184C450 184 430 188 412 198" stroke="#42A2E0" stroke-width="30" stroke-linecap="round"/>
+  <g transform="translate(240 140)">
+    <rect x="-16" y="-12" width="80" height="48" rx="8" fill="#0E4C7D" stroke="#073557" stroke-width="6"/>
+    <rect x="10" y="-20" width="28" height="16" rx="4" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+    <rect x="10" y="24" width="28" height="10" rx="3" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+    <rect x="-6" y="0" width="12" height="14" fill="#F7D046"/>
+    <rect x="10" y="0" width="12" height="14" fill="#F7D046"/>
+    <rect x="26" y="0" width="12" height="14" fill="#F7D046"/>
+  </g>
+  <g transform="translate(360 140)">
+    <rect x="-16" y="-12" width="80" height="48" rx="8" fill="#0E4C7D" stroke="#073557" stroke-width="6"/>
+    <rect x="10" y="-20" width="28" height="16" rx="4" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+    <rect x="10" y="24" width="28" height="10" rx="3" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+    <rect x="-6" y="0" width="12" height="14" fill="#F7D046"/>
+    <rect x="10" y="0" width="12" height="14" fill="#F7D046"/>
+    <rect x="26" y="0" width="12" height="14" fill="#F7D046"/>
+  </g>
+  <g transform="translate(300 520)">
+    <rect x="-16" y="-12" width="80" height="48" rx="8" fill="#0E4C7D" stroke="#073557" stroke-width="6"/>
+    <rect x="10" y="-20" width="28" height="16" rx="4" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+    <rect x="10" y="24" width="28" height="10" rx="3" fill="#9BC8F2" stroke="#073557" stroke-width="4"/>
+    <rect x="-6" y="0" width="12" height="14" fill="#F7D046"/>
+    <rect x="10" y="0" width="12" height="14" fill="#F7D046"/>
+    <rect x="26" y="0" width="12" height="14" fill="#F7D046"/>
+  </g>
+</svg>
